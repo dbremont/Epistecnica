@@ -136,4 +136,4 @@ Above the pathway sits the level at which conversions are **controlled** rather 
 - [Protein Complex](/view.html?p=notes/nature/life/molecular/protein-complex.md)
 - [Molecular Assembly](/view.html?p=notes/nature/life/molecular/molecular-assembly.md)
 - [Metabolic Pathway](/view.html?p=notes/nature/life/process/metabolic-pathway.md)
-- [Cognitive](/view.html?p=notes/nature/life/organism/human/cognition.md)
+- [Cognitive](/view.html?p=notes/nature/life/organism/human/cognitive.md)

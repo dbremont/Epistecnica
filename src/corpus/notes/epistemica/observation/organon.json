@@ -738,7 +738,7 @@
       "name": "SI Unit",
       "type": "standard",
       "description": "The defined scale a measurement is expressed against; the definitions changed in 2019 from artefacts to constants.",
-      "note": "notes/nature/measurement-units.md"
+      "note": null
     },
     {
       "id": "calibration",
@@ -815,14 +815,14 @@
       "name": "Quantum Measurement",
       "type": "theory",
       "description": "The measurement problem: the interaction between apparatus and system in quantum mechanics, where observation is not a passive read.",
-      "note": "notes/nature/measurement-in-quantum-mechanics.md"
+      "note": null
     },
     {
       "id": "quantum-measurement-effects",
       "name": "Quantum Measurement Effects",
       "type": "theory",
       "description": "The observable consequences of measuring a quantum system — back-action, disturbance and the limits they set on simultaneous knowledge.",
-      "note": "notes/nature/quantum-measurement-effects.md"
+      "note": null
     },
     {
       "id": "current-measurement",

@@ -110,9 +110,8 @@ The choice matters, and the other readings fail for reasons worth stating. An os
 - [Philosophia Naturalis et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-naturalis-et-operis.md) (schema owner)
 - [Wave](/view.html?p=notes/nature/wave/wave.md) — the propagating case of the same pattern
 - [Sound](/view.html?p=notes/nature/sound.md) — the case where the pattern and its propagation are both present
-- [Frequency (Periodicity)](/view.html?p=notes/nature/frequency-periodicity.md) · [Periodic](/view.html?p=notes/nature/periodic.md) · [Amplitude](/view.html?p=notes/nature/amplitude-a.md) — the quantities and the weaker property
+- [Frequency (Periodicity)](/view.html?p=notes/nature/frequency-periodicity.md) · [Periodic](/view.html?p=notes/nature/periodic.md) · Amplitude — the quantities and the weaker property
 - [Oscillation](/view.html?p=notes/nature/wave/oscillation.md) — the pattern this quantity counts
-- [Alternating Current](/view.html?p=notes/nature/alternating-current-ac.md) — the electrical instance of the pattern
 - [Harmonic Analysis](/view.html?p=notes/miscellanea/discipline/mathematical/harmonic-analysis.md) — the discipline that decomposes an oscillation into its harmonics
 - [Stability Theory](/view.html?p=notes/epistemica/mathematical/change/stability-theory.md) — the dynamical reading: equilibrium, linearization, limit cycle
 - [Coupled Oscillator Network](/view.html?p=notes/epistemica/mathematical/change/rsp/coupled-oscillator-network.html) — the playground that simulates the coupled case

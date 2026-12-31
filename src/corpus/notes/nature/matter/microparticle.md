@@ -32,7 +32,6 @@ Limitation checklist: **Scale** (the class spans four orders of magnitude) appli
 
 - [Matter](/view.html?p=notes/nature/matter/matter.md) — the type table that carries the size-class rows.
 - [Nanoparticle](/view.html?p=notes/nature/matter/nanoparticle.md) — the size class below.
-- [Colloid](/view.html?p=notes/nature/matter/colloid.md) — the dispersed state whose particles grow out of the nanoparticle regime.
 
 ## References
 

@@ -88,7 +88,5 @@ Related: [Dynamic](/view.html?p=notes/epistemica/meta/nature/dynamic.md), [Chang
 - [Change](/view.html?p=notes/epistemica/meta/nature/change.md) — the event/process reading of state difference.
 - [Property](/view.html?p=notes/epistemica/meta/nature/property.md) — why a trend is not a body-carried property.
 - [Pattern](/view.html?p=notes/epistemica/meta/theory/pattern.md) — regularity and completion.
-- [Time Series](/view.html?p=notes/nature/time-series.md) — the natural element a trend is predicated over.
-- [Smoothness & Regularity](/view.html?p=notes/nature/smoothness-regularity.md) — the adjacent regularity phenomenon.
 - [Smoothing](/view.html?p=notes/epistemica/inference/smoothing/readme.md) — the epistemic/technical reading of trend extraction.
 - [Smoothing](/view.html?p=notes/epistemica/inference/smoothing/readme.md) — smoothers and trend filters that isolate trend and cycle components.

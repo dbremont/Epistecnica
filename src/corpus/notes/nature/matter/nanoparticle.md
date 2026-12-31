@@ -32,7 +32,6 @@ Limitation checklist: **Scale** (the regime sits between the molecular and the b
 
 - [Matter](/view.html?p=notes/nature/matter/matter.md) — the type table that carries the size-class rows.
 - [Microparticle](/view.html?p=notes/nature/matter/microparticle.md) — the size class above.
-- [Colloid](/view.html?p=notes/nature/matter/colloid.md) — the dispersed-particle reading where the two regimes meet.
 - [Bose–Einstein Condensate](/view.html?p=notes/nature/matter/state/bose-einstein-condensate.md) — a different regime change, from the state side.
 
 ## References

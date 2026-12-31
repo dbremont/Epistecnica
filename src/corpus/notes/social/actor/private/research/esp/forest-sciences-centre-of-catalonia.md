@@ -95,4 +95,4 @@ The model works when the three axes — research, transfer, implementation — r
 - [Forest Sector](/view.html?p=notes/technica/production/industry/forest/readme.md) — the industry the centre serves.
 - [Research System](/view.html?p=notes/social/collective/governance/domain/research/research-system.md) — the research-system reading.
 - [Eurecat](/view.html?p=notes/social/actor/private/research/esp/eurecat-centro-tecnologico-de-cataluna.md) · [Catalan Institute for Water Research](/view.html?p=notes/social/actor/private/research/esp/the-catalan-institute-for-water-research.md) · [Barcelona Institute of Science and Technology](/view.html?p=notes/social/actor/private/research/esp/barcelona-institute-of-science-and-technology.md) — the Catalan peer centres.
-- [Rainforest](/view.html?p=notes/nature/ecosystem/rainforest.md) · [Pine Tree](/view.html?p=notes/nature/life/organism/plant/pine-tree-pinus-taeda.md) — the natural elements the centre studies.
+- [Rainforest](/view.html?p=notes/nature/ecosystem/rainforest.md) · Pine Tree — the natural elements the centre studies.

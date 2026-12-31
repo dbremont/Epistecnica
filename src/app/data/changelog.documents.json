@@ -24442,6 +24442,11 @@
     "kind": "feat",
     "summary": "Entry created for Lamb's Hydrodynamics (6th ed. 1932, Dover reprint 1945) with the archive scan: the structure of the treatise (irrotational flow and complex methods, wave motion, vortices, viscous fluid as the difficult case) and its place as the analytical counterpart of CFD - the reference solution a numerical method is validated against.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-31",
+    "kind": "edit",
+    "summary": "Remove a link to a deleted natural-corpus placeholder stub after the corpus cleanup."
    }
   ]
  },

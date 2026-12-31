@@ -28,7 +28,6 @@ tags: [note, discipline, geoscience, catalog]
 **Objects of study** — the natural instances the branch reads.
 
 - [Rock](/view.html?p=notes/nature/matter/geological/rock.md), [Mineral](/view.html?p=notes/nature/matter/geological/mineral.md), [Sediment](/view.html?p=notes/nature/matter/geological/sediment.md) and [Soil](/view.html?p=notes/nature/matter/geological/soil.md) — the material bodies.
-- [Regolith / Weathered Bedrock](/view.html?p=notes/nature/matter/geological/regolith-weathered-bedrock.md) — the weathered mantle the surface processes leave behind.
 
 **Methods and tools** — how the branch warrants its claims. The techniques themselves are technical elements and live under [Technica](/view.html?p=notes/technica/meta/tecnica.md): field mapping, petrography, geochronology, geophysical survey, geochemical analysis, remote sensing and basin modelling.
 

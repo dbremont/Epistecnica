@@ -57,5 +57,5 @@ Three regimes of driving follow, and they are the note's practical content. **Fr
 - Den Hartog, J. P. (1956). *Mechanical vibrations* (4th ed.). McGraw-Hill. — forced vibration, resonance and isolation stated for designers
 - [Oscillation](/view.html?p=notes/nature/wave/oscillation.md) — the temporal pattern this is the mechanical case of
 - [Wave](/view.html?p=notes/nature/wave/wave.md) — the oscillation that travels, and the boundary of this note
-- [Natural Frequency](/view.html?p=notes/nature/natural-frequencys.md) · [Frequency and Periodicity](/view.html?p=notes/nature/frequency-periodicity.md) · [Amplitude](/view.html?p=notes/nature/amplitude-a.md)
+- Natural Frequency · [Frequency and Periodicity](/view.html?p=notes/nature/frequency-periodicity.md) · Amplitude
 - [Beam](/view.html?p=notes/nature/body/beam.md) · [Column](/view.html?p=notes/nature/body/column.md) · [Structure](/view.html?p=notes/nature/body/structure.md) — the bodies that vibrate, and the ones whose fatigue bound this sets

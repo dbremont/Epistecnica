@@ -22,18 +22,7 @@ order: 0
 | --- | --- |
 | [Fundamental Interaction](/view.html?p=notes/nature/interaction/fundamental-interaction.md) | The four interactions and their unification — the electroweak case stated in the note. |
 | [Fundamental Molecular Interaction](/view.html?p=notes/nature/interaction/fundamental-molecular-interaction.md) | The intermolecular attractions and repulsions that decide the properties of a molecular substance. |
-| [Electromagnetic Interactions](/view.html?p=notes/nature/interaction/electromagnetic-interactions.md) | The interaction of charges and currents — the one that builds chemistry and matter as it is met. |
-| [Electron Interaction](/view.html?p=notes/nature/interaction/electron-interaction.md) | The interaction of an electron with its surroundings and with other electrons. |
-| [Quantum Mechanical Interactions](/view.html?p=notes/nature/interaction/quantum-mechanical-interactions.md) | Interactions described as exchange and superposition rather than as classical fields. |
-| [Configuration Interaction (CI)](/view.html?p=notes/nature/interaction/configuration-interaction-ci.md) | The mixing of electronic configurations in a quantum-chemistry calculation. |
-| [Cosmological Interactions](/view.html?p=notes/nature/interaction/cosmological-interactions.md) | Interactions at the scale where gravity and the expansion of the universe set the frame. |
-| [Emergent and Collective Interactions](/view.html?p=notes/nature/interaction/emergent-and-collective-interactions.md) | Interactions whose effect is a collective behaviour rather than a pairwise sum. |
-| [Physical Interaction](/view.html?p=notes/nature/interaction/physical-interaction.md) | The general notion: two physical elements affecting each other. |
-| [Interaction Space](/view.html?p=notes/nature/interaction/interaction-space.md) | The space in which the possible interactions of a system are laid out. |
 | [Interaction / Effects](/view.html?p=notes/nature/interaction/interaction-effects.md) | The effects an interaction produces — the observable side of the relation. |
-| [Interaction's Outcomes](/view.html?p=notes/nature/interaction/interactions-outcomes.md) | What the interaction leaves behind: the state change read as an outcome. |
-| [Taxonomy of Interactions](/view.html?p=notes/nature/interaction/taxonomy-of-interactions.md) | The classification the shelf applies, stated as its own note. |
-| [Specialized and Niche Interactions](/view.html?p=notes/nature/interaction/specialized-and-niche-interactions.md) | Interactions that hold only in a narrow regime, and the models built for them. |
 
 Most of these are still undecomposed imports: they state a type and mark the expansion as pending. The shelf exists so that the family can be worked in one place.
 

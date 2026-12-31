@@ -126,7 +126,7 @@ The concept under evaluation is **Phosphorite**, defined above as *a sedimentary
 - [Phosphorite deposits](https://en.wikipedia.org/wiki/Phosphorite#Deposits)
 - [Phosphoric acid](https://en.wikipedia.org/wiki/Phosphoric_acid)
 - [Ore](/view.html?p=notes/nature/matter/geological/ore.md) — the economic reading of the same body, with grade, recovery and cut-off
-- [Rock](/view.html?p=notes/nature/matter/geological/rock.md) · [Mineral](/view.html?p=notes/nature/matter/geological/mineral.md) · [Sedimentary Cover](/view.html?p=notes/nature/matter/geological/sedimentary-cover.md)
+- [Rock](/view.html?p=notes/nature/matter/geological/rock.md) · [Mineral](/view.html?p=notes/nature/matter/geological/mineral.md) · Sedimentary Cover
 - [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) — the production system that consumes phosphate rock
 - [How to decompose any natural instance?](/view.html?p=notes/philosophia-naturalis-et-operis.md) — the tabular and recursive views, the level gate and the Limitation checklist
 - [Philosophia Naturalis et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-naturalis-et-operis.md) — the schema and the table contract

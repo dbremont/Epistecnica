@@ -6,7 +6,7 @@ tags: [note, social, hong-kong, governance, migration, talent-attraction, case]
 
 > The **Quality Migrant Admission Scheme** (**QMAS**) is a points-based admission scheme through which the Hong Kong Special Administrative Region selects highly skilled or talented people to settle in Hong Kong without requiring a prior offer of local employment. It began on 28 June 2006 with an annual quota; quota limits were suspended in 2022, and the enhanced General Points Test introduced in November 2024 operates without an annual quota.
 
-> QMAS is a **governance case** in the [Migration](/view.html?p=notes/social/collective/governance/domain/migration/readme.md) domain and an instance of the **Talent Attraction Program** instrument family (#299) filed in [Investment Promotion](/view.html?p=notes/social/collective/governance/domain/market/investment-promotion.md). It is not the natural element [Migration](/view.html?p=notes/nature/migration.md) and not a new instrument note: the family already exists, and this note records one deployed scheme, what it selects, and what the record shows.
+> QMAS is a **governance case** in the [Migration](/view.html?p=notes/social/collective/governance/domain/migration/readme.md) domain and an instance of the **Talent Attraction Program** instrument family (#299) filed in [Investment Promotion](/view.html?p=notes/social/collective/governance/domain/market/investment-promotion.md). It is not the natural element Migration and not a new instrument note: the family already exists, and this note records one deployed scheme, what it selects, and what the record shows.
 
 ## Design
 

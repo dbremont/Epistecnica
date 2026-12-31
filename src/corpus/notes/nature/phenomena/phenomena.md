@@ -66,13 +66,12 @@ Each is a pattern that any sufficiently similar system will exhibit, and each is
 | Surface and phase | Capillary action, Cavitation | A liquid interface under a pressure or surface-tension gradient |
 | Coupling | Piezoelectric effect | A crystal converting strain to charge and back |
 
-Two neighbours are deliberately **not** on this shelf, and both are visible from here: [Oscillation](/view.html?p=notes/nature/wave/oscillation.md) and [Vibration](/view.html?p=notes/nature/wave/vibration.md) are the temporal patterns a wave *carries*, and they are decomposed on the wave shelf where their relation to propagation is the subject; [Pitch](/view.html?p=notes/nature/pitch.md) is the perceptual property of a frequency, not the pattern of its shifting.
+Two neighbours are deliberately **not** on this shelf, and both are visible from here: [Oscillation](/view.html?p=notes/nature/wave/oscillation.md) and [Vibration](/view.html?p=notes/nature/wave/vibration.md) are the temporal patterns a wave *carries*, and they are decomposed on the wave shelf where their relation to propagation is the subject; pitch is the perceptual property of a frequency, not the pattern of its shifting.
 
 ## References
 
 - [Oscillation](/view.html?p=notes/nature/wave/oscillation.md) — the temporal pattern the propagation phenomena are predicated over
 - [Wave](/view.html?p=notes/nature/wave/wave.md) — the carrier, and the notes on its formal description
 - [Frequency (Periodicity)](/view.html?p=notes/nature/frequency-periodicity.md) — the property every propagation phenomenon is stated in terms of
-- [Phenomena Space](/view.html?p=notes/nature/phenomena-space.md) — the placeholder for the space reading of the same family
 - [Universe](/view.html?p=notes/nature/universe.md) — where several of the propagation phenomena are observed at cosmological scale
 - [How to decompose any natural instance?](/view.html?p=notes/philosophia-naturalis-et-operis.md)

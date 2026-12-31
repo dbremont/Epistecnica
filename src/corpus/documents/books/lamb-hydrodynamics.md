@@ -27,6 +27,5 @@ tags: [document, book, fluid-mechanics, mathematics, hydrodynamics]
 ## References
 
 - [Archive.org — Hydrodynamics (Lamb), Dover reprint](https://archive.org/details/hydrodynamics00lamb/mode/2up)
-- [Fluid Dynamics Models](/view.html?p=notes/nature/result/fluid-dynamics-models.md) — the model catalogue the book grounds
 - [Continuum Mechanics Framework](/view.html?p=notes/epistemica/singular/continuum-mechanic-framework.md) — the framework the equations belong to
 - [2.25 Advanced Fluid Mechanics](/view.html?p=courses/2-25-advanced-fluid-mechanics-fall-2013/readme.md) — the course that teaches the regimes

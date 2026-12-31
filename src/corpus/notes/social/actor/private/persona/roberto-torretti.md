@@ -105,7 +105,6 @@ The National Prize in 2011 was shared with Carla Cordua, his wife and occasional
 - [Geometry](/view.html?p=notes/epistemica/mathematical/geometry/geometry.md) — the mathematical field whose nineteenth-century philosophy he surveyed
 - [Principle of Relativity](/view.html?p=notes/nature/result/principle/principle-of-relativity.md) — the physical principle at the centre of *Relativity and Geometry*
 - [Time Dilation](/view.html?p=notes/nature/time-dilation.md) — a relativistic effect discussed in the disputed questions
-- [Spacetime as Substrate](/view.html?p=notes/nature/spacetime-as-substrate.md) — the spacetime picture his philosophy of relativity presupposes
 - [Epistemology](/view.html?p=notes/epistemica/meta/theory/epistemology.md) — the theory of knowledge his Kantian position belongs to
 - [Physics](/view.html?p=notes/miscellanea/discipline/physical/physics.md) — the discipline whose theories he reconstructed
 - [Theory of Probability](/view.html?p=notes/epistemica/inference/probability/theory-of-probability.md) — the probability debates he treated in *Creative Understanding*

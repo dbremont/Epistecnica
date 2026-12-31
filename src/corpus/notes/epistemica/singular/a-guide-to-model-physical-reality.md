@@ -71,7 +71,7 @@ Description of physical reality
 | Motion | Phenomenon | [Motion](/view.html?p=notes/nature/motion.md) | noted |
 | Magnetism | Phenomenon | [Magnetism](/view.html?p=notes/nature/magnetism.md) | noted |
 | Radiation | Phenomenon | [Radiation](/view.html?p=notes/nature/radiation.md) | noted |
-| Nuclear decay | Phenomenon | [Nuclear Fission](/view.html?p=notes/nature/nuclear-fission.md) · [Electron Capture / Beta Decay](/view.html?p=notes/nature/electron-capture-beta-decay.md) | **no general note** — the two covered cases only |
+| Nuclear decay | Phenomenon | [Nuclear Fission](/view.html?p=notes/nature/nuclear-fission.md) · Electron Capture / Beta Decay | **no general note** — the two covered cases only |
 | Reference frame | Description | [Reference Frame](/view.html?p=notes/epistemica/singular/reference-frame.md) | noted |
 | Configuration space | Description | [Configuration Space](/view.html?p=notes/epistemica/singular/configuration-space.md) | noted |
 | Phase space | Description | [Phase Space](/view.html?p=notes/epistemica/singular/phase-space.md) | noted |

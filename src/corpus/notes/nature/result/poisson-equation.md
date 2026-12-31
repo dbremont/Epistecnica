@@ -41,7 +41,7 @@ What is **out**: the phenomena the six readings describe — the electrostatic f
 
 ### What epistemic element type does this epistemic instance belong to?
 
-**`Epistemic Construction`**, kind **`Model`** — a construction enabling prediction or explanation of a segment. It is a *result*: a law of the field obtained from Gauss's law plus the definition of the potential, not an observation and not the theory that carries the constructs. It is **not** a `Theory`: the field and the potential are supplied by the theory that owns them ([electrostatics](/view.html?p=notes/nature/electrostatic-discharge-esd.md), Newtonian gravitation), and the equation states only how the field is sourced. It is **not** a `Description`: it asserts the field at every point of a region, including where nothing has been measured.
+**`Epistemic Construction`**, kind **`Model`** — a construction enabling prediction or explanation of a segment. It is a *result*: a law of the field obtained from Gauss's law plus the definition of the potential, not an observation and not the theory that carries the constructs. It is **not** a `Theory`: the field and the potential are supplied by the theory that owns them (electrostatics, Newtonian gravitation), and the equation states only how the field is sourced. It is **not** a `Description`: it asserts the field at every point of a region, including where nothing has been measured.
 
 Its standing is `Validated` inside the static, linear, continuum regime — where the field is measured to obey it — and it is silent outside it: no retardation, no radiation, no nonlinear medium, no quantum source.
 
@@ -132,5 +132,4 @@ The concept under evaluation is **the Poisson equation**, precised as *the ellip
 - Evans, L. C. (2010). *Partial differential equations* (2nd ed.). American Mathematical Society. — ellipticity, the fundamental solution, and the maximum principle
 - Debye, P., & Hückel, E. (1923). Zur Theorie der Elektrolyte. I. *Physikalische Zeitschrift*, 24, 185–206. — screening, and the length scale the form acquires
 - [Equation](/view.html?p=notes/nature/result/equation.md) — the shelf master: why one form serves six fields
-- [Conservative Electrostatics](/view.html?p=notes/nature/conservative-electrostatics.md) — the natural reading of the potential the equation solves for
 - [Boltzmann Equation](/view.html?p=notes/nature/result/boltzmann-equation.md) — the counter-case, where the closure rather than the form carries the physics

@@ -45,7 +45,6 @@ He spent the war in Hungary, joined the resistance, and helped Jews and Allied a
 
 - [Albert Szent-Györgyi](https://en.wikipedia.org/wiki/Albert_Szent-Gy%C3%B6rgyi)
 - [Metabolism](/view.html?p=notes/nature/life/organism/human/metabolism.md) — the corpus note that cites his 1957 energy-metabolism paper
-- [Actin](/view.html?p=notes/nature/actin.md) — the protein he isolated with Straub
 - [Protein](/view.html?p=notes/nature/life/molecular/protein.md) — the molecular class the late work speculated about
 - [Discovery of Penicillin](/view.html?p=notes/epistemica/observation/experiment/discovery-of-penicillin.md) — the sibling case of a discovery that reorganised medicine
 - Szent-Györgyi, A. (1937). Oxidation, energy transfer, and vitamins. Nobel lecture.

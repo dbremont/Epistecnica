@@ -78,7 +78,7 @@ Nothing about it is a source of energy. The field stores energy, and a magnet re
 ## Where they appear
 
 - **Machines** — motors, generators and actuators, where the permanent magnet replaces the field winding and the [electromagnet](/view.html?p=notes/nature/electromagnet.md) becomes unnecessary.
-- **Sensing and storage** — Hall and magnetoresistive sensors, [GMR](/view.html?p=notes/nature/giant-magnetoresistance-gmr.md) read heads, and [MRAM](/view.html?p=notes/nature/magnetic-random-access-memory-mram.md), which stores a bit as a magnetization direction.
+- **Sensing and storage** — Hall and magnetoresistive sensors, GMR read heads, and MRAM, which stores a bit as a magnetization direction.
 - **Medicine and research** — [superconducting](/view.html?p=notes/nature/superconductivity.md) magnets for MRI and particle accelerators, where the field is the instrument.
 - **Navigation** — lodestone and the compass, the first instrument built on a body that keeps its alignment.
 
@@ -87,5 +87,5 @@ Nothing about it is a source of energy. The field stores energy, and a magnet re
 - https://en.wikipedia.org/wiki/Magnet
 - [Magnetism](/view.html?p=notes/nature/magnetism.md) — the phenomenon this body produces · [Electromagnet](/view.html?p=notes/nature/electromagnet.md) — the current-driven case · [Electromagnetic Field](/view.html?p=notes/nature/electromagnetic-field-em.md) — the field the body carries
 - [Spin](/view.html?p=notes/nature/property/spin.md) — the microscopic moment the alignment is built from · [Electron](/view.html?p=notes/nature/matter/elementary/electron.md) — the particle whose spin and motion produce it
-- [Solid State Phenomena](/view.html?p=notes/nature/solid-state-phenomena.md) — the magnetic materials and effects · [Superconductivity](/view.html?p=notes/nature/superconductivity.md) · [Giant Magnetoresistance (GMR)](/view.html?p=notes/nature/giant-magnetoresistance-gmr.md) · [Magnetic Random Access Memory (MRAM)](/view.html?p=notes/nature/magnetic-random-access-memory-mram.md)
+- [Solid State Phenomena](/view.html?p=notes/nature/solid-state-phenomena.md) — the magnetic materials and effects · [Superconductivity](/view.html?p=notes/nature/superconductivity.md) · Giant Magnetoresistance (GMR) · Magnetic Random Access Memory (MRAM)
 - [Physical Object](/view.html?p=notes/nature/body/physical-object.md) — the body family the magnet is a member of · [How to decompose any natural instance?](/view.html?p=notes/philosophia-naturalis-et-operis.md)

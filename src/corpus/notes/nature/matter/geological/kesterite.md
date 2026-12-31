@@ -28,5 +28,4 @@ tags: [note, nature, substance-matter, mineral, materials-science]
 - [Kesterite — Wikipedia](https://en.wikipedia.org/wiki/Kesterite)
 - [Copper zinc tin sulfide — Wikipedia](https://en.wikipedia.org/wiki/Copper_zinc_tin_sulfide)
 - [Solar Energy](/view.html?p=notes/nature/solar-energy.md) — the conversion the absorber serves
-- [Crystalline Structure](/view.html?p=notes/nature/crystalline-structure.md) — the structure family
 - [Semiconductor](/view.html?p=notes/nature/semiconductor.md) — the electronic reading of the absorber

@@ -57,4 +57,4 @@ Three facts organise the phenomenon:
 - Mason, W. P. (1950). *Piezoelectric crystals and their application to ultrasonics*. Van Nostrand. — the transducer as an engineering object
 - [Piezoelectricity](https://en.wikipedia.org/wiki/Piezoelectricity)
 - [Phenomena](/view.html?p=notes/nature/phenomena/phenomena.md) · [Resonance](/view.html?p=notes/nature/phenomena/resonance.md)
-- [Crystalline Structure](/view.html?p=notes/nature/crystalline-structure.md) · [Crystal Symmetry](/view.html?p=notes/epistemica/mathematical/symmetry.md) · [Vibration](/view.html?p=notes/nature/wave/vibration.md)
+- Crystalline Structure · [Crystal Symmetry](/view.html?p=notes/epistemica/mathematical/symmetry.md) · [Vibration](/view.html?p=notes/nature/wave/vibration.md)

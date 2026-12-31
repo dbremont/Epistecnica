@@ -62,4 +62,4 @@ which says the height grows with surface tension $\gamma$ and the cosine of the 
 - Feynman, R. P., Leighton, R. B., & Sands, M. (1963). *The Feynman lectures on physics* (Vol. II, ch. 40). Addison-Wesley. — surface tension and the capillary length derived from an energy balance
 - [Capillary action](https://en.wikipedia.org/wiki/Capillary_action)
 - [Phenomena](/view.html?p=notes/nature/phenomena/phenomena.md) · [Cavitation](/view.html?p=notes/nature/phenomena/cavitation.md)
-- [Surfaces and Capillarity](/view.html?p=notes/nature/porosity.md) · [Soil](/view.html?p=notes/nature/matter/geological/soil.md) · [Porous Media Transport](/view.html?p=notes/nature/porous-media-transport.md)
+- [Surfaces and Capillarity](/view.html?p=notes/nature/porosity.md) · [Soil](/view.html?p=notes/nature/matter/geological/soil.md) · Porous Media Transport

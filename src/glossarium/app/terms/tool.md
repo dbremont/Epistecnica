@@ -18,6 +18,5 @@ Read as a **technical tool**, the term names an implement that bears directly on
 ## References
 
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
-- [Toolset](/view.html?p=notes/nature/toolset.md)
 - [Tooling](/view.html?p=notes/technica/materiotecnia/tooling.md)
 - [Machine](/glossarium/?t=machine)

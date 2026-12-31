@@ -30,7 +30,6 @@ Allele-frequency models, Hardy–Weinberg analysis, linkage-disequilibrium analy
 - [Ecology](/view.html?p=notes/miscellanea/discipline/life/ecology.md)
 - [Biology](/view.html?p=notes/miscellanea/discipline/life/biology.md)
 - [Biological Sciences](/view.html?p=notes/miscellanea/discipline/life/biological-sciences.md)
-- [Mendelian Genetics](/view.html?p=notes/nature/mendelian-genetics.md)
 
 ## References
 

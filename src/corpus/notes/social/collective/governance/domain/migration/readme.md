@@ -6,7 +6,7 @@ tags: [note, social, governance, domain, migration, catalog]
 
 > **Migration** is a governance domain: the policy target formed by the entry, residence, settlement, departure and return of people across jurisdictional borders. It covers who is admitted and on what status, the conditions attached to stay, and how movement is facilitated, controlled or refused.
 
-> This is the policy domain, not the natural phenomenon at [Migration](/view.html?p=notes/nature/migration.md) and not the social process at [Social Mobility](/view.html?p=notes/social/dynamic/mobility.md). A state's admission scheme belongs here; an account of why people move does not.
+> This is the policy domain, not the natural phenomenon at Migration and not the social process at [Social Mobility](/view.html?p=notes/social/dynamic/mobility.md). A state's admission scheme belongs here; an account of why people move does not.
 
 ## Domain space
 
@@ -42,5 +42,4 @@ Migration policy is not one instrument but a bundle of admissions, statuses, con
 - [Quality Migrant Admission Scheme — Immigration Department](https://www.immd.gov.hk/eng/services/visas/quality_migrant_admission_scheme.html)
 - [Statistics on applications received and quota allotted under the Quality Migrant Admission Scheme — ImmD open data](https://www.immd.gov.hk/opendata/eng/law-and-security/visas/Statistics_Received_Quota_Allotted_QMAS_EN.csv)
 - [Hong Kong: The Facts — Immigration — GovHK](https://www.gov.hk/en/about/abouthk/factsheets/docs/immigration.pdf)
-- [Migration](/view.html?p=notes/nature/migration.md) — the natural element reading, not this governance domain
 - [Social Mobility](/view.html?p=notes/social/dynamic/mobility.md) — the adjacent social-process note

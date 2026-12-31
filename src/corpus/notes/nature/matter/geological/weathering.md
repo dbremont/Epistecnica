@@ -119,7 +119,7 @@ Carbonate weathering is the reversible case: dissolving limestone consumes CO₂
 
 The accumulated record of weathering is a profile: fresh rock at the base, saprolite above it, the soil horizons at the top. The profile's thickness and mineralogy record the balance of weathering and removal, and its clay fraction records how far hydrolysis has gone.
 
-Two extremes are worth naming. In the humid tropics, intense leaching removes silica and alkalis and concentrates iron and aluminium oxides: the lateritic profile, the same process that makes [bauxite](/view.html?p=notes/nature/matter/geological/bauxite.md) where the parent rock carries enough aluminium. In carbonate terrains, dissolution dominates and produces the karst regime — pavements, sinkholes, caves and a drainage network that runs underground. Between them sit the ordinary profiles that produce [soil](/view.html?p=notes/nature/matter/geological/soil.md) and the [regolith](/view.html?p=notes/nature/matter/geological/regolith-weathered-bedrock.md) that covers most of the land surface.
+Two extremes are worth naming. In the humid tropics, intense leaching removes silica and alkalis and concentrates iron and aluminium oxides: the lateritic profile, the same process that makes [bauxite](/view.html?p=notes/nature/matter/geological/bauxite.md) where the parent rock carries enough aluminium. In carbonate terrains, dissolution dominates and produces the karst regime — pavements, sinkholes, caves and a drainage network that runs underground. Between them sit the ordinary profiles that produce [soil](/view.html?p=notes/nature/matter/geological/soil.md) and the regolith that covers most of the land surface.
 
 ## The Built Environment
 

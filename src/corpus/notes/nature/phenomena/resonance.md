@@ -60,4 +60,4 @@ whose steady amplitude peaks near $\omega\approx\omega_0$ at a value that scales
 - Feynman, R. P., Leighton, R. B., & Sands, M. (1963). *The Feynman lectures on physics* (Vol. I, ch. 23). Addison-Wesley. — the phase argument, which is the honest explanation
 - [Resonance](https://en.wikipedia.org/wiki/Resonance)
 - [Phenomena](/view.html?p=notes/nature/phenomena/phenomena.md) · [Vibration](/view.html?p=notes/nature/wave/vibration.md) · [Oscillation](/view.html?p=notes/nature/wave/oscillation.md)
-- [Frequency (Periodicity)](/view.html?p=notes/nature/frequency-periodicity.md) · [Natural Frequency](/view.html?p=notes/nature/natural-frequencys.md)
+- [Frequency (Periodicity)](/view.html?p=notes/nature/frequency-periodicity.md) · Natural Frequency

@@ -117,4 +117,3 @@ The concept under evaluation is **Drug**, defined above as *the active principle
 - [Pharmaceutical Pipeline](/view.html?p=notes/technica/production/industry/pharmaceutical/pharma-pipeline.md) — the regulated system that turns the molecule into a medicine.
 - [Human](/view.html?p=notes/nature/life/organism/human/human.md) — the organism the drug acts on.
 - [Neuron](/view.html?p=notes/nature/life/organism/human/neuron.md) — the cell whose channels, receptors and transporters most drugs target.
-- [Synapse in Nervous System](/view.html?p=notes/nature/life/organism/human/synapse-in-nervous-system.md) — where the receptor and transporter targets sit.

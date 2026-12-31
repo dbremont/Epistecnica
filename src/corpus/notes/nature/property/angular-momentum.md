@@ -83,5 +83,5 @@ $[L_i,L_j]=i\hbar\,\varepsilon_{ijk}L_k$, so a state cannot have a sharp $\mathb
 - Goldstein, H. (1980). *Classical mechanics* (2nd ed.). Addison-Wesley. — the classical treatment, Euler angles and the inertia tensor
 - [Angular momentum](https://en.wikipedia.org/wiki/Angular_momentum)
 - [Property](/view.html?p=notes/nature/property/property.md) — the shelf this belongs to, and the intrinsic / interaction-derived split
-- [Momentum](/view.html?p=notes/nature/property/momentum.md) · [Spin](/view.html?p=notes/nature/property/spin.md) · [Inertia](/view.html?p=notes/nature/property/inertia.md) · [Photon Momentum](/view.html?p=notes/nature/photon-momentum.md) · [Electromagnetic Momentum](/view.html?p=notes/nature/electromagnetic-momentum.md)
+- [Momentum](/view.html?p=notes/nature/property/momentum.md) · [Spin](/view.html?p=notes/nature/property/spin.md) · [Inertia](/view.html?p=notes/nature/property/inertia.md) · Photon Momentum · Electromagnetic Momentum
 - [Rigid-Body Mechanics](/view.html?p=notes/epistemica/singular/rigid-body-mechanics.md) · [Moment of Inertia Tensor](/view.html?p=notes/epistemica/mathematical/tensor/moment-of-inertia-tensor.md) · [Conservation Law](/view.html?p=notes/epistemica/meta/guidance/principle/conservation-law.md) · [Symmetry](/view.html?p=notes/nature/result/principle/symmetry.md)

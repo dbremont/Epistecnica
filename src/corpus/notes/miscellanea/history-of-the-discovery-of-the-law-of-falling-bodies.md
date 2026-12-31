@@ -115,7 +115,6 @@ qa:
 - Thomas B. Settle, "An Experiment in the History of Science", *Science* 133 (1961) — the inclined-plane reconstruction
 - Emilio Segrè, *From Falling Bodies to Radio Waves* (1984) — the classical mechanics narrative
 - [Free Fall](/view.html?p=notes/nature/free-fall.md) — the natural element this history establishes the law of
-- [Galileo's Conceptual Experiment](/view.html?p=notes/nature/galileos-conceptual-experiment.md) — the thought experiment on unequal weights
 - [Gravity](/view.html?p=notes/nature/gravity.md) — the interaction Newton unified with terrestrial fall
 - [Acceleration](/view.html?p=notes/nature/property/acceleration.md) · [Mass](/view.html?p=notes/nature/property/mass.md) — the quantities the law relates
 - [Reference Frame](/view.html?p=notes/epistemica/singular/reference-frame.md) — the frame in which free fall is defined

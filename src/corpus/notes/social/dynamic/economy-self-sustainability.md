@@ -155,7 +155,6 @@ See [Economic Crisis](/view.html?p=notes/social/dynamic/crisis/economic-crisis.m
 - [Steady State](/view.html?p=notes/epistemica/meta/guidance/steady-state.md) — the stationary-state reading.
 - [Autopoiesis](/view.html?p=notes/nature/life/organism/autopoiesis.md) — the biological metaphor.
 - [Homeostasis](/view.html?p=notes/nature/life/organism/human/homeostasis.md) — self-correcting regulation.
-- [Systems Metabolism](/view.html?p=notes/nature/systems-metabolism.md) — the metabolic reading.
 - [François Quesnay](/view.html?p=notes/social/actor/private/persona/francois-quesnay.md), [Karl Marx](/view.html?p=notes/social/actor/private/persona/karl-marx.md), [Wassily Leontief](/view.html?p=notes/social/actor/private/persona/wassily-leontief.md), [Nicholas Georgescu-Roegen](/view.html?p=notes/social/actor/private/persona/nicholas-georgescu-roegen.md) — the lineage.
 
 ## References

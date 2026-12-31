@@ -35,7 +35,7 @@ The vocabulary of technique is defined in the Glossarium. This note lists the te
 
 ### Terms without an entry
 
-- **Technique Space** — the set of all possible techniques available within a domain, visualized as a landscape of options or capabilities. Read as a natural element, it is [Technique Space](/view.html?p=notes/nature/technique-space.md).
+- **Technique Space** — the set of all possible techniques available within a domain, visualized as a landscape of options or capabilities.
 - **Technique Interdependence** — the way techniques rely on, complement, or constrain each other within the technique space.
 - **Technique Innovation Potential** — the capacity of a given technique or technique space to generate new, more effective methods.
 - **Production Space** — the set of all feasible configurations, processes and resources through which techniques can be applied to generate outputs; the operational or systemic landscape in which techniques are enacted, including both physical and organizational dimensions.
@@ -77,6 +77,5 @@ The vocabulary of technique is defined in the Glossarium. This note lists the te
 
 - [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md) — the reflexive scope and the vocabulary of technique
 - [Meta Technical Element](/view.html?p=notes/technica/meta/technical-element.md) — the element, its [realization paths](/view.html?p=notes/technica/meta/technical-element-realization.md) and life cycle
-- [Technique Space](/view.html?p=notes/nature/technique-space.md) — the natural-element reading of the technique landscape
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md)
 - [Technē](/glossarium/?t=techne) — the knowledge dimension of technique

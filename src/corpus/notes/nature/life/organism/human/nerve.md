@@ -94,6 +94,4 @@ Readable secondarily as a `Building Block` of the nervous system: the guide lice
 - [Neuron](/view.html?p=notes/nature/life/organism/human/neuron.md) — the cell whose axon the nerve carries.
 - [Nervous System](/view.html?p=notes/nature/life/organism/human/nervous-system.md) — the system the nerve is a part of.
 - [Human Nervous System](/view.html?p=notes/nature/life/organism/human/human-nervous-system.md) — the human instance, with its CNS/PNS division.
-- [Synapse in Nervous System](/view.html?p=notes/nature/life/organism/human/synapse-in-nervous-system.md) — where the fibres end.
-- [Myelination](/view.html?p=notes/nature/myelination.md) — the sheathing process whose peripheral agent is the Schwann cell.
 - [Muscle](/view.html?p=notes/nature/life/organism/human/muscle.md) — the effector of motor fibres.

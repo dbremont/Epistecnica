@@ -71,9 +71,9 @@ The table states the split and the criterion each type is individuated by; each 
 
 | Elementary Particle Type | Identity criterion | Members on this shelf |
 | --- | --- | --- |
-| Fermion | Half-integer spin; antisymmetric under exchange, so two never occupy one state | [Fermions (Matter Particles)](/view.html?p=notes/nature/matter/elementary/fermiom.md) |
-| Quark | Colour charge; confined, never observed free | [Quark](/view.html?p=notes/nature/matter/elementary/quark.md), [Quark Antiquarks](/view.html?p=notes/nature/matter/elementary/quark-antiquarks.md) |
-| Lepton | Colour-neutral fermion | [Leptons (matter fermions)](/view.html?p=notes/nature/matter/elementary/leptons-matter-fermions.md), [Lepton Antiparticles](/view.html?p=notes/nature/matter/elementary/lepton-antiparticles.md) |
+| Fermion | Half-integer spin; antisymmetric under exchange, so two never occupy one state | Fermions (Matter Particles) |
+| Quark | Colour charge; confined, never observed free | [Quark](/view.html?p=notes/nature/matter/elementary/quark.md), Quark Antiquarks |
+| Lepton | Colour-neutral fermion | Leptons (matter fermions), Lepton Antiparticles |
 | Charged lepton | Lepton carrying electric charge | [Electron](/view.html?p=notes/nature/matter/elementary/electron.md), [Muon](/view.html?p=notes/nature/matter/elementary/muon.md) |
 | Neutrino | Neutral lepton, weak interaction only | [neutrinos](/view.html?p=notes/nature/matter/elementary/neutrinos.md) |
 | Boson | Integer spin; symmetric under exchange | [boson](/view.html?p=notes/nature/matter/elementary/boson.md) |
@@ -85,9 +85,9 @@ The table states the split and the criterion each type is individuated by; each 
 
 The directory holds three kinds of note that the tree does **not** contain, because none of them is an elementary particle:
 
-- **The fields** — [Neutrino Field](/view.html?p=notes/nature/matter/elementary/neutrino-field.md) and [Higgs Field](/view.html?p=notes/nature/matter/elementary/higgs-field.md). They are the substrate the particles are excitations of, typed beside the particles rather than under them; the tree reads them through `(→ Substrate)`, never as a part.
-- **The modelling concepts** — [Quantum Particle](/view.html?p=notes/nature/matter/elementary/quantum-particle.md), [Classical Particle](/view.html?p=notes/nature/matter/elementary/classical-particle.md), [Free Particle](/view.html?p=notes/nature/matter/elementary/free-particle.md), [Mediator Particle](/view.html?p=notes/nature/matter/elementary/mediator-particle.md). They state what "particle" means at a resolution, or what role a particle plays in an interaction; a free particle is not a kind of elementary particle, it is an elementary particle in a state.
-- **The composites, which stay at the root** — [Proton](/view.html?p=notes/nature/matter/elementary/proton.md), [Composite Particle (Hadron)](/view.html?p=notes/nature/matter/elementary/composite-particle-hadron.md), [Atom](/view.html?p=notes/nature/atom.md). The tree stops where composition stops: a proton is a bound state of quarks, so it is decomposed in the hadron note and in the atom it sits in, not here.
+- **The fields** — Neutrino Field and [Higgs Field](/view.html?p=notes/nature/matter/elementary/higgs-field.md). They are the substrate the particles are excitations of, typed beside the particles rather than under them; the tree reads them through `(→ Substrate)`, never as a part.
+- **The modelling concepts** — [Quantum Particle](/view.html?p=notes/nature/matter/elementary/quantum-particle.md), Classical Particle, [Free Particle](/view.html?p=notes/nature/matter/elementary/free-particle.md), Mediator Particle. They state what "particle" means at a resolution, or what role a particle plays in an interaction; a free particle is not a kind of elementary particle, it is an elementary particle in a state.
+- **The composites, which stay at the root** — [Proton](/view.html?p=notes/nature/matter/elementary/proton.md), Composite Particle (Hadron), [Atom](/view.html?p=notes/nature/atom.md). The tree stops where composition stops: a proton is a bound state of quarks, so it is decomposed in the hadron note and in the atom it sits in, not here.
 
 **Limitation checklist.** The segment exhibits *Scale* (where the particle reading gives way to the field reading is a resolution choice, and the same object answers to both), *Uncertainty* (the graviton is unobserved, and colour confinement means a quark is never met alone), *Emergence* (mass arrives through the Higgs condensate, and hadron masses come from binding energy rather than from constituent masses), *Computational Complexity* (the predictions that individuate these kinds are lattice-gauge computations) and *Many-Body coupling* (no elementary particle is observed outside the interactions that create it).
 

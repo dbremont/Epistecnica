@@ -58,4 +58,4 @@ The mechanism is a transverse vector field, and the essential facts are few:
 - Hecht, E. (2017). *Optics* (5th ed.). Pearson. — the working account, with the instruments
 - [Polarization (waves)](https://en.wikipedia.org/wiki/Polarization_(waves))
 - [Phenomena](/view.html?p=notes/nature/phenomena/phenomena.md) · [Interference](/view.html?p=notes/nature/phenomena/interference.md) · [Dispersion](/view.html?p=notes/nature/phenomena/dispersion.md)
-- [Wave](/view.html?p=notes/nature/wave/wave.md) · [Light](/view.html?p=notes/nature/light.md) · [Polarity](/view.html?p=notes/nature/polarity.md)
+- [Wave](/view.html?p=notes/nature/wave/wave.md) · [Light](/view.html?p=notes/nature/light.md) · Polarity

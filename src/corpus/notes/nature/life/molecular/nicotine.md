@@ -88,7 +88,6 @@ Readable secondarily as a `Building Block`: at the level of the alkaloid class i
 - [Alkaloids](/view.html?p=notes/nature/alkaloids.md)
 - [Toxin](/view.html?p=notes/nature/life/molecular/toxin.md)
 - [Metabolite](/view.html?p=notes/nature/life/molecular/metabolite.md)
-- [Acetylcholine (ACh)](/view.html?p=notes/nature/acetylcholine-ach.md) — the endogenous ligand at the receptor nicotine is named for.
 - [Molecule](/view.html?p=notes/nature/matter/molecule.md)
 - [Plant](/view.html?p=notes/nature/life/organism/plant/plant.md)
 - [Protein](/view.html?p=notes/nature/life/molecular/protein.md) — the receptor is one.

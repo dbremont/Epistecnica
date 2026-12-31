@@ -32,7 +32,6 @@ Field observation, manipulative field experiments, long-term monitoring, compara
 - [Biology](/view.html?p=notes/miscellanea/discipline/life/biology.md)
 - [Population Genetics](/view.html?p=notes/miscellanea/discipline/life/population-genetics.md)
 - [Biome](/view.html?p=notes/nature/ecosystem/biome.md)
-- [Biosphere](/view.html?p=notes/nature/ecosystem/biosphere.md)
 
 ## References
 
