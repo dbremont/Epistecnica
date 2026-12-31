@@ -156424,7 +156424,9 @@
    {
     "date": "2026-12-31",
     "kind": "edit",
-    "summary": "Link the China lithography drive informe in the development and industrial policy section."
+    "summary": "Link the China lithography drive informe in the development and industrial policy section.",
+    "commit": "574493164a84f8046755341fcfbaf285a1bbae5d",
+    "before": "edee511de9b773ff7784490db238a5af30582112"
    }
   ]
  },
@@ -165186,7 +165188,9 @@
    {
     "date": "2026-12-31",
     "kind": "edit",
-    "summary": "Add the Lithography Technology Set to the design and fabrication component table."
+    "summary": "Add the Lithography Technology Set to the design and fabrication component table.",
+    "commit": "574493164a84f8046755341fcfbaf285a1bbae5d",
+    "before": "edee511de9b773ff7784490db238a5af30582112"
    }
   ]
  },
@@ -165701,7 +165705,9 @@
    {
     "date": "2026-12-31",
     "kind": "edit",
-    "summary": "Expand Photolithography into a short technical note linked to the Lithography Technology Set and the China lithography report."
+    "summary": "Expand Photolithography into a short technical note linked to the Lithography Technology Set and the China lithography report.",
+    "commit": "574493164a84f8046755341fcfbaf285a1bbae5d",
+    "before": "edee511de9b773ff7784490db238a5af30582112"
    }
   ]
  },
@@ -183434,7 +183440,8 @@
    {
     "date": "2026-12-31",
     "kind": "create",
-    "summary": "Create the informe on China’s lithography drive: the DUV/EUV technology set, 02 Special Project, research lineages, papers, people, firms, institutes, finance, milestones and the evidence behind 2025–2026 capability claims."
+    "summary": "Create the informe on China’s lithography drive: the DUV/EUV technology set, 02 Special Project, research lineages, papers, people, firms, institutes, finance, milestones and the evidence behind 2025–2026 capability claims.",
+    "commit": "574493164a84f8046755341fcfbaf285a1bbae5d"
    }
   ]
  },
@@ -183444,7 +183451,8 @@
    {
     "date": "2026-12-31",
     "kind": "create",
-    "summary": "Create the Lithography Technology Set decomposition: exposure sources, optics, mask, stages, resist, track, metrology, process practices, principles, parameters, constraints, evolution and evaluations."
+    "summary": "Create the Lithography Technology Set decomposition: exposure sources, optics, mask, stages, resist, track, metrology, process practices, principles, parameters, constraints, evolution and evaluations.",
+    "commit": "574493164a84f8046755341fcfbaf285a1bbae5d"
    }
   ]
  }
