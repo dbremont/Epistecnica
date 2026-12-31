@@ -8149,6 +8149,11 @@
     "summary": "A table of fundamental ideas and the mathematical areas each becomes, read as the building blocks of the areas the corpus files by branch.",
     "commit": "df7ac0bf03e5bd14251625b55a7009f80039346b",
     "before": "904c936fdda2f5a7f04b6760c7525c2f629e7849"
+   },
+   {
+    "date": "2026-12-31",
+    "kind": "docs",
+    "summary": "Add references to the guides, atlases and mathematical method notes; update the fundamental ideas table."
    }
   ]
  },
@@ -154593,6 +154598,11 @@
     "summary": "Add the Firm Space roster of finance firms and investment vehicles with returns, risk notes and public references.",
     "commit": "294d95b5355fd4cfaa9d8721b5b6ca9d579af4a4",
     "before": "4db178c4e6c2deb3c2548b584f8f38bd948dbf89"
+   },
+   {
+    "date": "2026-12-31",
+    "kind": "docs",
+    "summary": "Add the Market Ecosystem table (financial actors, tape, exchanges, brokers, market makers, clearing, custody, oversight)."
    }
   ]
  },

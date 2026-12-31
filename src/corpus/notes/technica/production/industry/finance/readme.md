@@ -40,6 +40,21 @@ In the most abstract, system-level terms, the **function of finance** is:
 | **Financial Industry Segment**  | Subdivision of an industry based on a specific business activity, customer group, product, market, or other relevant criterion.                            | Retail Banking, Corporate Banking, Mortgage Banking, Reinsurance                               |
 | **Specific Financial Activity** | A specific economic activity performed within an industry segment.                                                                                         | Deposit-taking, mortgage lending, equity underwriting, securities trading, claims underwriting |
 
+## Market Ecosystem
+
+> The market ecosystem is the set of participants, venues and infrastructures through which orders become trades and trades become settled positions. Most trades never appear on the public tape: brokers and market makers absorb or internalize the order flow — through off-exchange dealing and venues such as dark pools — and only part of the resulting activity is reported.
+
+| Element | Description | Role |
+| --- | --- | --- |
+| **Financial Actor** | Participant with a position or order — household, firm, fund, bank, government, trader. | Originates orders, bears risk, supplies or demands capital and liquidity. |
+| **Tape** | Consolidated record of reported trades. | Post-trade transparency and price reference; most trades are absorbed off-tape by brokers and market makers before anything is reported. |
+| **Stock Exchange** | Regulated venue with listing rules, order book and auctions. | Central matching, price discovery, execution and listing. |
+| **Broker** | Intermediary handling client orders and market access. | Execution, routing, best execution and order absorption. |
+| **Market Maker** | Continuous two-sided liquidity provider. | Immediacy, inventory absorption and off-exchange liquidity. |
+| **Clearinghouse** | Central counterparty for executed trades. | Novation, netting and settlement risk management. |
+| **Custodian / CSD** | Settlement and safekeeping infrastructure. | Asset custody, delivery-versus-payment and ownership records. |
+| **Regulator / Supervisor** | Market and prudential authority. | Rules, reporting, oversight and financial stability. |
+
 ### What are the ontic–epistemic categories of elements that exist in the financial sector?
 
 Ontic - Epistemic Category:
