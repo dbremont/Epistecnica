@@ -156417,7 +156417,9 @@
    {
     "date": "2026-12-31",
     "kind": "edit",
-    "summary": "Link the Chinese public–quasi-public firms informe in the state and public services section."
+    "summary": "Link the Chinese public–quasi-public firms informe in the state and public services section.",
+    "commit": "03f42a3b684286c4be5e091c31736d131983c69f",
+    "before": "88a532997eb0830cda103d10efa042fa03329b1e"
    }
   ]
  },
@@ -183406,7 +183408,8 @@
    {
     "date": "2026-12-31",
     "kind": "create",
-    "summary": "Create the informe on Chinese public and quasi-public firms: ownership, control, governance and operational model space, with a firm-characterization table, six case studies and a QA section."
+    "summary": "Create the informe on Chinese public and quasi-public firms: ownership, control, governance and operational model space, with a firm-characterization table, six case studies and a QA section.",
+    "commit": "03f42a3b684286c4be5e091c31736d131983c69f"
    }
   ]
  }
