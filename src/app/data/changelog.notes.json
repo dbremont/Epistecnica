@@ -156420,6 +156420,11 @@
     "summary": "Link the Chinese public–quasi-public firms informe in the state and public services section.",
     "commit": "03f42a3b684286c4be5e091c31736d131983c69f",
     "before": "88a532997eb0830cda103d10efa042fa03329b1e"
+   },
+   {
+    "date": "2026-12-31",
+    "kind": "edit",
+    "summary": "Link the China lithography drive informe in the development and industrial policy section."
    }
   ]
  },
@@ -165177,6 +165182,11 @@
     "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
     "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-31",
+    "kind": "edit",
+    "summary": "Add the Lithography Technology Set to the design and fabrication component table."
    }
   ]
  },
@@ -165687,6 +165697,11 @@
     "kind": "move",
     "summary": "Move from technica/general/fisicatecnica/electromagnetic/photolithography.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
     "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
+   },
+   {
+    "date": "2026-12-31",
+    "kind": "edit",
+    "summary": "Expand Photolithography into a short technical note linked to the Lithography Technology Set and the China lithography report."
    }
   ]
  },
@@ -183410,6 +183425,26 @@
     "kind": "create",
     "summary": "Create the informe on Chinese public and quasi-public firms: ownership, control, governance and operational model space, with a firm-characterization table, six case studies and a QA section.",
     "commit": "03f42a3b684286c4be5e091c31736d131983c69f"
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/informe/china-lithography-euv-duv-industrial-drive.md",
+  "logs": [
+   {
+    "date": "2026-12-31",
+    "kind": "create",
+    "summary": "Create the informe on China’s lithography drive: the DUV/EUV technology set, 02 Special Project, research lineages, papers, people, firms, institutes, finance, milestones and the evidence behind 2025–2026 capability claims."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/lithography-technology-set.md",
+  "logs": [
+   {
+    "date": "2026-12-31",
+    "kind": "create",
+    "summary": "Create the Lithography Technology Set decomposition: exposure sources, optics, mask, stages, resist, track, metrology, process practices, principles, parameters, constraints, evolution and evaluations."
    }
   ]
  }

@@ -101,6 +101,7 @@ The governance machinery — public administration, the civil service, the gover
 ## Development and industrial policy
 
 - [A Defense of Industrial Policy](/view.html?p=notes/social/collective/governance/writing/informe/a-defense-of-industrial-policy.md)
+- [China's Lithography Drive: DUV, EUV and the Industrial System of Patterning](/view.html?p=notes/social/collective/governance/writing/informe/china-lithography-euv-duv-industrial-drive.md) — the lithography technology set, the 02 Special Project, the research lineages from capillary Z-pinch sources to EUV optics, and the firms, institutes, finance and milestone record of China's DUV/EUV drive.
 - [An Essay on the Complexity of Development Policy](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-the-complexity-of-development-policy.md)
 - [Guia Para Explicar el Desarrollo](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-explaining-development.md)
 - [An Essay on the “Black - Book“ of Economic Development](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-the-black-book-of-economic-development.md)
